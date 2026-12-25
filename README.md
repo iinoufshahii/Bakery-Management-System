@@ -2,6 +2,8 @@
 
 Bakery Management System is a Java Swing desktop application built in NetBeans for managing a bakery business. It supports separate workflows for customers, cashiers, bakers, and managers, with MySQL used as the backend database.
 
+![Bakery Management System walkthrough: login, customer, cashier, baker and manager screens](docs/demo.gif)
+
 ## Overview
 
 The application appears to be centered around the bakery brand name **Homely Treats**. It starts with a splash screen, then opens a login screen where users choose a role and sign in. Customers can register through the signup screen, while staff users log in through the shared authentication flow.
